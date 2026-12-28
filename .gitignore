@@ -1,0 +1,13 @@
+/app/
+/bin/
+/obj/
+/out/
+/.inno/
+/unix/node_modules/
+/unix/dist/
+/unix/www/
+/unix/icon.png
+/android/.gradle/
+/android/build/
+/android/app/build/
+*.jks
