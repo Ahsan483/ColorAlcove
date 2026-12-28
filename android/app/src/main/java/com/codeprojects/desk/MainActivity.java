@@ -272,7 +272,7 @@ public class MainActivity extends Activity {
     private void test() {
         boolean pages = id.equals("pagesdesk"), colors = id.equals("colorxchange");
         String click = "(t)=>[...document.querySelectorAll('button')].find((b)=>b.textContent.includes(t))?.click()";
-        web.postDelayed(() -> web.evaluateJavascript("(" + click + colors ? ")('sample picture')" : ")('sample data')", null), 8000);
+        web.postDelayed(() -> web.evaluateJavascript("(" + click + (colors ? ")('sample picture')" : ")('sample data')"), null), 8000);
         web.postDelayed(() -> web.evaluateJavascript(pages ? "(" + click + ")('Save PDF')" : colors ? "(" + click + ")('Save');setTimeout(()=>(" + click + ")('Save picture'),500)" : "cpSave('test.txt','text/plain',btoa('test'))", null), 13000);
         web.postDelayed(() -> web.evaluateJavascript("document.querySelector('.aw-main')?.innerText.slice(0,200)", (text) -> {
             int backups = 0;
