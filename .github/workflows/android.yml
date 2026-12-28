@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
 env:
-  APP: ColorxChange
+  APP: ColorAlcove
 jobs:
   test:
     runs-on: ubuntu-latest

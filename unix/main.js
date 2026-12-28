@@ -6,8 +6,10 @@ const { pathToFileURL } = require('url');
 
 const name = app.getName();
 const id = name.toLowerCase();
-// Saved data belongs to this address. Changing it would make every user start empty.
-const origin = `app://${id}`;
+// Saved data belongs to this address and folder. Changing them would make every user start empty,
+// so an app that was renamed keeps using its first name here.
+const firstName = { payslipalcove: 'PayslipDesk', resumealcove: 'ApplyDesk' }[id] ?? name;
+const origin = `app://${firstName.toLowerCase()}`;
 const website = 'https://www.codeprojectsofficial.com';
 const www = path.join(__dirname, 'www');
 const KEEP = 30;
@@ -15,6 +17,7 @@ const KEEP = 30;
 const at = process.argv.indexOf('--selftest');
 const testFile = at > 0 ? path.resolve(process.argv[at + 1]) : '';
 if (testFile) app.setPath('userData', `${testFile}.data`);
+else if (firstName !== name) app.setPath('userData', path.join(app.getPath('appData'), firstName));
 const backups = () => (testFile ? `${testFile}.backups` : path.join(app.getPath('documents'), name, 'Backups'));
 
 protocol.registerSchemesAsPrivileged([{ scheme: 'app', privileges: { standard: true, secure: true, supportFetchAPI: true } }]);
@@ -102,8 +105,8 @@ async function test(page) {
     const after = await text();
     const count = fs.existsSync(backups()) ? fs.readdirSync(backups()).length : 0;
     const version = await page.executeJavaScript('window.cpDesktop');
-    // PagesDesk and ColorxChange keep no data, so they make no backup.
-    ok = before.length > 5 && after !== before && count === (['pagesdesk', 'colorxchange'].includes(id) ? 0 : 1) && /^\d+\.\d+$/.test(version);
+    // PDFAlcove and ColorAlcove keep no data, so they make no backup.
+    ok = before.length > 5 && after !== before && count === (['pdfalcove', 'coloralcove'].includes(id) ? 0 : 1) && /^\d+\.\d+$/.test(version);
     log = `before: ${before}\nafter: ${after}\nbackups: ${count}\nversion: ${version}\npassed: ${ok}`;
   } catch (e) {
     log += `\n${e.stack}`;

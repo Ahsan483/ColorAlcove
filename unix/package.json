@@ -1,9 +1,9 @@
 {
-  "name": "colorxchange",
-  "productName": "ColorxChange",
-  "version": "1.0.0",
+  "name": "coloralcove",
+  "productName": "ColorAlcove",
+  "version": "1.1.0",
   "description": "Change colors in pictures, PDF files and videos.",
-  "homepage": "https://www.codeprojectsofficial.com/tools/colorxchange",
+  "homepage": "https://www.codeprojectsofficial.com/tools/coloralcove",
   "author": {
     "name": "Code Projects",
     "email": "codeprojectsofficial@gmail.com"
@@ -16,7 +16,7 @@
     "electron-builder": "26.18.0"
   },
   "build": {
-    "appId": "com.codeprojectsofficial.colorxchange",
+    "appId": "com.codeprojectsofficial.coloralcove",
     "copyright": "Code Projects",
     "files": [
       "main.js",

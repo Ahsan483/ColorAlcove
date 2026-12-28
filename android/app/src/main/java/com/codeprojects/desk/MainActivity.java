@@ -270,7 +270,7 @@ public class MainActivity extends Activity {
 
     /** Used by smoke-test.sh, and only on phones with USB debugging on. It opens the sample data and saves a file. */
     private void test() {
-        boolean pages = id.equals("pagesdesk"), colors = id.equals("colorxchange");
+        boolean pages = id.equals("pdfalcove"), colors = id.equals("coloralcove");
         String click = "(t)=>[...document.querySelectorAll('button')].find((b)=>b.textContent.includes(t))?.click()";
         web.postDelayed(() -> web.evaluateJavascript("(" + click + (colors ? ")('sample picture')" : ")('sample data')"), null), 8000);
         web.postDelayed(() -> web.evaluateJavascript(pages ? "(" + click + ")('Save PDF')" : colors ? "(" + click + ")('Save');setTimeout(()=>(" + click + ")('Save picture'),500)" : "cpSave('test.txt','text/plain',btoa('test'))", null), 13000);

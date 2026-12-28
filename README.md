@@ -1,12 +1,12 @@
-# ColorxChange: change colors in images, PDFs and videos
+# ColorAlcove: change colors in images, PDFs and videos
 
 Tap a color in your file and choose the new one. Light and shadow stay, so a red sofa becomes a blue sofa and not a blue spot. The work is done on your own device.
 
-**[Open it in the browser](https://www.codeprojectsofficial.com/apps/colorxchange)** or [download it](#download). Free, No watermark, No upload, No sign-up.
+**[Open it in the browser](https://www.codeprojectsofficial.com/apps/coloralcove)** or [download it](#download). Free, No watermark, No upload, No sign-up.
 
-Made by [Code Projects](https://www.codeprojectsofficial.com). More about it: [ColorxChange on codeprojectsofficial.com](https://www.codeprojectsofficial.com/tools/colorxchange).
+Made by [Code Projects](https://www.codeprojectsofficial.com). More about it: [ColorAlcove on codeprojectsofficial.com](https://www.codeprojectsofficial.com/tools/coloralcove).
 
-![A sample room in ColorxChange. The red sofa was changed to blue and keeps its shadows](docs/colorxchange-picture.webp)
+![A sample room in ColorAlcove. The red sofa was changed to blue and keeps its shadows](docs/coloralcove-picture.webp)
 
 ## What it does
 
@@ -17,20 +17,20 @@ Made by [Code Projects](https://www.codeprojectsofficial.com). More about it: [C
 - **Change words in a PDF:** Tap a line of text in a PDF and write something else in its place.
 - **Crop and adjust:** Cut to a square or a phone format, turn and mirror, and set brightness, contrast and color strength.
 
-![A price list in ColorxChange with its red parts changed to green](docs/colorxchange-pdf.webp)
+![A price list in ColorAlcove with its red parts changed to green](docs/coloralcove-pdf.webp)
 
 ## Download
 
 | System | File | First start |
 |---|---|---|
-| Windows 10 and 11 | [ColorxChangeSetup.exe](https://github.com/Ahsan483/ColorxChange/releases/latest/download/ColorxChangeSetup.exe) | If Windows shows "Windows protected your PC", choose More info, then Run anyway. |
-| Mac with Apple chip | [ColorxChange-mac-arm64.dmg](https://github.com/Ahsan483/ColorxChange/releases/latest/download/ColorxChange-mac-arm64.dmg) | Drag it to Applications and open it. Then go to System Settings, Privacy & Security, Open Anyway. |
-| Mac with Intel chip | [ColorxChange-mac-x64.dmg](https://github.com/Ahsan483/ColorxChange/releases/latest/download/ColorxChange-mac-x64.dmg) | The same. |
-| Ubuntu, Debian, Mint | [ColorxChange-linux-x64.deb](https://github.com/Ahsan483/ColorxChange/releases/latest/download/ColorxChange-linux-x64.deb) | `sudo apt install ./ColorxChange-linux-x64.deb` |
-| Other Linux | [ColorxChange-linux-x64.AppImage](https://github.com/Ahsan483/ColorxChange/releases/latest/download/ColorxChange-linux-x64.AppImage) | Make it executable, then open it. |
-| Android, iPhone, Chromebook | [Open the app](https://www.codeprojectsofficial.com/apps/colorxchange) | Use "Install the app" in Chrome, or Share and Add to Home Screen on an iPhone. |
+| Windows 10 and 11 | [ColorAlcoveSetup.exe](https://github.com/Ahsan483/ColorAlcove/releases/latest/download/ColorAlcoveSetup.exe) | If Windows shows "Windows protected your PC", choose More info, then Run anyway. |
+| Mac with Apple chip | [ColorAlcove-mac-arm64.dmg](https://github.com/Ahsan483/ColorAlcove/releases/latest/download/ColorAlcove-mac-arm64.dmg) | Drag it to Applications and open it. Then go to System Settings, Privacy & Security, Open Anyway. |
+| Mac with Intel chip | [ColorAlcove-mac-x64.dmg](https://github.com/Ahsan483/ColorAlcove/releases/latest/download/ColorAlcove-mac-x64.dmg) | The same. |
+| Ubuntu, Debian, Mint | [ColorAlcove-linux-x64.deb](https://github.com/Ahsan483/ColorAlcove/releases/latest/download/ColorAlcove-linux-x64.deb) | `sudo apt install ./ColorAlcove-linux-x64.deb` |
+| Other Linux | [ColorAlcove-linux-x64.AppImage](https://github.com/Ahsan483/ColorAlcove/releases/latest/download/ColorAlcove-linux-x64.AppImage) | Make it executable, then open it. |
+| Android, iPhone, Chromebook | [Open the app](https://www.codeprojectsofficial.com/apps/coloralcove) | Use "Install the app" in Chrome, or Share and Add to Home Screen on an iPhone. |
 
-The warnings appear because the installers are not signed with a paid certificate. GitHub builds them from this repository, and you can follow each build under [Actions](https://github.com/Ahsan483/ColorxChange/actions). Each release has a checksum list.
+The warnings appear because the installers are not signed with a paid certificate. GitHub builds them from this repository, and you can follow each build under [Actions](https://github.com/Ahsan483/ColorAlcove/actions). Each release has a checksum list.
 
 ## How it works
 
@@ -81,7 +81,7 @@ Your files and data stay on your device. The installed program goes online only 
 
 ## Help and ideas
 
-Open an [issue](https://github.com/Ahsan483/ColorxChange/issues), or use the help page in the app. Please do not post private documents or real salary data.
+Open an [issue](https://github.com/Ahsan483/ColorAlcove/issues), or use the help page in the app. Please do not post private documents or real salary data.
 
 ## Licence
 
