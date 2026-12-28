@@ -4,6 +4,8 @@ Tap a color in your file and choose the new one. Light and shadow stay, so a red
 
 **[Open it in the browser](https://www.codeprojectsofficial.com/apps/colorxchange)** or [download it](#download). Free, No watermark, No upload, No sign-up.
 
+Made by [Code Projects](https://www.codeprojectsofficial.com). More about it: [ColorxChange on codeprojectsofficial.com](https://www.codeprojectsofficial.com/tools/colorxchange).
+
 ![A sample room in ColorxChange. The red sofa was changed to blue and keeps its shadows](docs/colorxchange-picture.webp)
 
 ## What it does
@@ -66,6 +68,12 @@ Pictures in rare formats and some special print colors. The app tells you after 
 
 **Can I install it and use it offline?**
 Yes. There are installers for Windows, Mac and Linux. On a Chromebook or Android phone, open the app in Chrome and use "Install the app". On an iPhone, use Share, then Add to Home Screen. After you have opened it once online, it also opens without a connection.
+
+## Guides
+
+- [How to change colors in a PDF](https://www.codeprojectsofficial.com/blog/change-colors-in-a-pdf)
+- [How to change the color of an object in a photo or video](https://www.codeprojectsofficial.com/blog/change-the-color-of-an-object-in-a-photo)
+- [How to make a logo background transparent](https://www.codeprojectsofficial.com/blog/make-a-logo-background-transparent)
 
 ## Privacy
 
