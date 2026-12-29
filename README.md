@@ -1,6 +1,6 @@
 # ColorAlcove: change colors in images, PDFs and videos
 
-Tap a color in your file and choose the new one. Light and shadow stay, so a red sofa becomes a blue sofa and not a blue spot. The work is done on your own device.
+ColorAlcove is a free app that changes one color into another. Tap a color in your file and choose the new one. The shadows stay as they are, so the result still looks like a photo. Your file is not uploaded.
 
 **[Open it in the browser](https://www.codeprojectsofficial.com/apps/coloralcove)** or [download it](#download). Free, No watermark, No upload, No sign-up.
 
