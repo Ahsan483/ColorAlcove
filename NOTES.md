@@ -1,7 +1,8 @@
-- More accurate: thin hair keeps its own color up to the tip, and pale things stay in front of a grainy background.
-- Removes backgrounds with uneven light, such as a wall that gets darker on one side.
-- Patterns inside the object stay exactly as they were.
-- PNG and WebP pictures are saved without any loss, and JPG in the best quality. Photos up to 64 megapixels keep their full size if the device has enough memory.
+- Transparent colors and backgrounds now work in PDFs and videos too, not only in pictures.
+- In a PDF, tap any color or remove the background. Text, lines, gradients and pictures are included, on all pages.
+- New: save a PDF page as a PNG picture with its transparent parts.
+- Transparent videos are saved as WebM, or as a normal video with a new background color.
+- Fixed: a new color could look paler than the one you chose when you changed several colors.
 
 | System | File |
 |---|---|

@@ -11,9 +11,9 @@ Made by [Code Projects](https://www.codeprojectsofficial.com). More about it: [C
 ## What it does
 
 - **Pictures:** Change a color in the whole picture or only in the area you tapped.
-- **Backgrounds:** Remove a plain background, keep the soft shadow, or choose a new background color. Tap any color to make it transparent.
-- **PDF files:** New colors for text, lines, tables, gradients and pictures on all pages. Text stays sharp and can still be searched.
-- **Videos:** The color changes in every frame and the sound stays. You can also save only a part of the video.
+- **Backgrounds:** Remove a plain background, keep the soft shadow, or choose a new background color. Tap any color to make it transparent. This works in pictures, PDFs and videos.
+- **PDF files:** New or transparent colors for text, lines, tables, gradients and pictures on all pages. Text stays sharp and can still be searched. You can also save a page as a transparent PNG.
+- **Videos:** The color changes in every frame and the sound stays. A plain background can become transparent or get a new color. You can also save only a part of the video.
 - **Text and stickers:** Add text, shapes, stickers and your own logo. Move, turn and resize them with the mouse or a finger.
 - **Change words in a PDF:** Tap a line of text in a PDF and write something else in its place.
 - **Crop and adjust:** Cut to a square or a phone format, turn and mirror, and set brightness, contrast and color strength.
@@ -38,7 +38,7 @@ The warnings appear because the installers are not signed with a paid certificat
 1. Press "Choose a file" and open a picture, a PDF or a video.
 2. Tap the color that you want to change, or choose one of the main colors in the list.
 3. Choose the new color. Move "Similar colors" until everything is included that should change.
-4. To remove the background of a picture, open "Background" and press "Remove background". You can also tap a color to make it transparent.
+4. To remove the background, open "Background" and press "Remove background". You can also tap a color to make it transparent.
 5. Add text or stickers if you like, and crop the picture.
 6. Open "Save" and save the new file. Your old file is not changed.
 
@@ -62,8 +62,17 @@ Yes, if the background is plain or softly shaded. Open "Background" and press "R
 **How do I keep the background transparent when I save?**
 Save the picture as PNG or WebP. A JPG cannot be transparent, so the empty parts get a solid color.
 
+**Can I make colors or the background transparent in a PDF?**
+Yes. Open "Background" and tap a color, or press "Remove background" to take away the paper and what fills the whole page. PDF programs show transparent parts in white, like paper. To see through them, save the page as a PNG picture or open the PDF in a design program.
+
+**Is a transparent text in a PDF deleted?**
+No. It is only invisible and can still be searched and copied. Do not use this to hide private information.
+
+**Can a video have a transparent background?**
+Yes, if the background is plain, such as a green screen. The video is saved as WebM. Chrome, Edge and Firefox show it with its transparency, but many players and iPhones do not. With a new background color you get a normal video.
+
 **How long does a video take?**
-Often about as long as the video itself. Large videos and older computers need more time. A smaller size in "Save" makes it faster. Keep the window open until it is done.
+Often about as long as the video itself. Removing a background takes much longer. Large videos and older computers need more time. A smaller size in "Save" makes it faster. Keep the window open until it is done.
 
 **Why did other things change color too?**
 They have a similar color. Lower "Similar colors", or use "Only the area I tapped" in a picture.
