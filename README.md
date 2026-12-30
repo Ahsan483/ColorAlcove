@@ -1,6 +1,6 @@
-# ColorAlcove: change colors in images, PDFs and videos
+# ColorAlcove: remove image backgrounds and change colors
 
-ColorAlcove is a free app that changes one color into another. Tap a color in your file and choose the new one. The shadows stay as they are, so the result still looks like a photo. Your file is not uploaded.
+ColorAlcove is a free app for pictures, PDFs and videos. Remove a plain background from a picture, make any color transparent, or change one color into another. The shadows stay, so a photo still looks real. Your file is not uploaded.
 
 **[Open it in the browser](https://www.codeprojectsofficial.com/apps/coloralcove)** or [download it](#download). Free, No watermark, No upload, No sign-up.
 
@@ -10,7 +10,8 @@ Made by [Code Projects](https://www.codeprojectsofficial.com). More about it: [C
 
 ## What it does
 
-- **Pictures:** Change a color in the whole picture or only in the area you tapped. Make a plain background transparent.
+- **Pictures:** Change a color in the whole picture or only in the area you tapped.
+- **Backgrounds:** Remove a plain background, keep the soft shadow, or choose a new background color. Tap any color to make it transparent.
 - **PDF files:** New colors for text, lines, tables, gradients and pictures on all pages. Text stays sharp and can still be searched.
 - **Videos:** The color changes in every frame and the sound stays. You can also save only a part of the video.
 - **Text and stickers:** Add text, shapes, stickers and your own logo. Move, turn and resize them with the mouse or a finger.
@@ -37,8 +38,9 @@ The warnings appear because the installers are not signed with a paid certificat
 1. Press "Choose a file" and open a picture, a PDF or a video.
 2. Tap the color that you want to change, or choose one of the main colors in the list.
 3. Choose the new color. Move "Similar colors" until everything is included that should change.
-4. Add text or stickers if you like, and crop the picture.
-5. Open "Save" and save the new file. Your old file is not changed.
+4. To remove the background of a picture, open "Background" and press "Remove background". You can also tap a color to make it transparent.
+5. Add text or stickers if you like, and crop the picture.
+6. Open "Save" and save the new file. Your old file is not changed.
 
 ## Questions
 
@@ -53,6 +55,12 @@ Yes. ColorAlcove has no watermark, no daily limit and no sign-up.
 
 **Which files can I open?**
 JPG, PNG, WebP and SVG pictures, PDF files, and videos that your browser can play. MP4 (H.264) and WebM work best. An SVG is saved as a normal picture, and only the first frame of an animated GIF is used.
+
+**Can it remove the background of a picture?**
+Yes, if the background is plain or softly shaded. Open "Background" and press "Remove background", then save the picture as PNG. For a busy background, such as a street or a room, you have to help with the brush.
+
+**How do I keep the background transparent when I save?**
+Save the picture as PNG or WebP. A JPG cannot be transparent, so the empty parts get a solid color.
 
 **How long does a video take?**
 Often about as long as the video itself. Large videos and older computers need more time. A smaller size in "Save" makes it faster. Keep the window open until it is done.
@@ -76,6 +84,9 @@ Yes. There are installers for Windows, Mac and Linux. On a Chromebook or Android
 
 - [How to change colors in a PDF](https://www.codeprojectsofficial.com/blog/change-colors-in-a-pdf)
 - [How to change the color of an object in a photo or video](https://www.codeprojectsofficial.com/blog/change-the-color-of-an-object-in-a-photo)
+- [How to remove the background from a picture](https://www.codeprojectsofficial.com/blog/remove-the-background-from-a-picture)
+- [How to make one color transparent in a picture](https://www.codeprojectsofficial.com/blog/make-a-color-transparent-in-a-picture)
+- [How to change the background color of a picture](https://www.codeprojectsofficial.com/blog/change-the-background-color-of-a-picture)
 - [How to make a logo background transparent](https://www.codeprojectsofficial.com/blog/make-a-logo-background-transparent)
 
 ## Privacy

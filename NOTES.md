@@ -1,8 +1,7 @@
-- New "Background" tab for pictures: remove the background, make it transparent or give it a new color.
-- Tap any colors to make them transparent, as many as you like.
-- Fix the result by hand with two brushes: erase, and bring back.
-- Edges, thin lines and soft shadows become partly see-through, so no old color stays around them.
-- Works best with a plain or softly shaded background. A busy background needs the brush.
+- More accurate: thin hair keeps its own color up to the tip, and pale things stay in front of a grainy background.
+- Removes backgrounds with uneven light, such as a wall that gets darker on one side.
+- Patterns inside the object stay exactly as they were.
+- PNG and WebP pictures are saved without any loss, and JPG in the best quality. Photos up to 64 megapixels keep their full size if the device has enough memory.
 
 | System | File |
 |---|---|
