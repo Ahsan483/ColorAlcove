@@ -1,4 +1,8 @@
-- The app has a new name: ColorAlcove. Before, it was ColorxChange. Everything works as before.
+- New "Background" tab for pictures: remove the background, make it transparent or give it a new color.
+- Tap any colors to make them transparent, as many as you like.
+- Fix the result by hand with two brushes: erase, and bring back.
+- Edges, thin lines and soft shadows become partly see-through, so no old color stays around them.
+- Works best with a plain or softly shaded background. A busy background needs the brush.
 
 | System | File |
 |---|---|

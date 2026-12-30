@@ -42,11 +42,14 @@ The warnings appear because the installers are not signed with a paid certificat
 
 ## Questions
 
+**What is ColorAlcove?**
+ColorAlcove is a free color changer for pictures, PDF files and videos, made by Code Projects. It works in the browser and as a program for Windows, Mac and Linux. Until December 2026 it was called ColorxChange. It is not a coloring book or a color palette tool.
+
 **Are my files uploaded?**
 No. The app changes them on your device. Open it once, turn off your internet connection, and it still works.
 
 **Is it really free?**
-Yes. There is no watermark, no daily limit and no sign-up.
+Yes. ColorAlcove has no watermark, no daily limit and no sign-up.
 
 **Which files can I open?**
 JPG, PNG, WebP and SVG pictures, PDF files, and videos that your browser can play. MP4 (H.264) and WebM work best. An SVG is saved as a normal picture, and only the first frame of an animated GIF is used.
@@ -58,7 +61,7 @@ Often about as long as the video itself. Large videos and older computers need m
 They have a similar color. Lower "Similar colors", or use "Only the area I tapped" in a picture.
 
 **Can it change only one person or thing in a video?**
-Only if its color is different from the rest. The app looks at colors. It does not recognise people or things.
+Only if its color is different from the rest. ColorAlcove looks at colors. It does not recognise people or things.
 
 **Is the old text gone when I change words in a PDF?**
 No. The new text covers the old one, which can still be found in the file. Do not use it to hide private information.
